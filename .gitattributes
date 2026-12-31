@@ -1,0 +1,4 @@
+*.csv -text
+*.pbix binary
+*.pdf binary
+*.ipynb text eol=lf
