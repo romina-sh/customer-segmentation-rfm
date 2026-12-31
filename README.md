@@ -39,3 +39,9 @@ Open the PBIX file in Power BI Desktop. To refresh, use **Transform data → Dat
 ## Author
 
 Romina Shokouhyniaky
+
+## Copyright
+
+Copyright © 2026 Romina Shokouhyniaky. All rights reserved.
+
+[Scope and third-party materials](COPYRIGHT.md)
